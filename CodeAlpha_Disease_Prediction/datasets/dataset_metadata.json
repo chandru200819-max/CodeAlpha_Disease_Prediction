@@ -1,0 +1,610 @@
+{
+  "diabetes": {
+    "uci_id": 529,
+    "name": "Early Stage Diabetes Risk Prediction",
+    "repository_url": "https://archive.ics.uci.edu/dataset/529/early+stage+diabetes+risk+prediction+dataset",
+    "num_instances": 520,
+    "num_features": 16,
+    "feature_columns": [
+      "age",
+      "gender",
+      "polyuria",
+      "polydipsia",
+      "sudden_weight_loss",
+      "weakness",
+      "polyphagia",
+      "genital_thrush",
+      "visual_blurring",
+      "itching",
+      "irritability",
+      "delayed_healing",
+      "partial_paresis",
+      "muscle_stiffness",
+      "alopecia",
+      "obesity"
+    ],
+    "target_columns": [
+      "class"
+    ],
+    "abstract": "This dataset contains the sign and symptpom data of newly diabetic or would be diabetic patient. ",
+    "variables": [
+      {
+        "name": "age",
+        "role": "Feature",
+        "type": "Integer",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "gender",
+        "role": "Feature",
+        "type": "Categorical",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "polyuria",
+        "role": "Feature",
+        "type": "Binary",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "polydipsia",
+        "role": "Feature",
+        "type": "Binary",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "sudden_weight_loss",
+        "role": "Feature",
+        "type": "Binary",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "weakness",
+        "role": "Feature",
+        "type": "Binary",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "polyphagia",
+        "role": "Feature",
+        "type": "Binary",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "genital_thrush",
+        "role": "Feature",
+        "type": "Binary",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "visual_blurring",
+        "role": "Feature",
+        "type": "Binary",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "itching",
+        "role": "Feature",
+        "type": "Binary",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "irritability",
+        "role": "Feature",
+        "type": "Binary",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "delayed_healing",
+        "role": "Feature",
+        "type": "Binary",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "partial_paresis",
+        "role": "Feature",
+        "type": "Binary",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "muscle_stiffness",
+        "role": "Feature",
+        "type": "Binary",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "alopecia",
+        "role": "Feature",
+        "type": "Binary",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "obesity",
+        "role": "Feature",
+        "type": "Binary",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "class",
+        "role": "Target",
+        "type": "Binary",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      }
+    ]
+  },
+  "heart_disease": {
+    "uci_id": 45,
+    "name": "Heart Disease",
+    "repository_url": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+    "num_instances": 303,
+    "num_features": 13,
+    "feature_columns": [
+      "age",
+      "sex",
+      "cp",
+      "trestbps",
+      "chol",
+      "fbs",
+      "restecg",
+      "thalach",
+      "exang",
+      "oldpeak",
+      "slope",
+      "ca",
+      "thal"
+    ],
+    "target_columns": [
+      "num"
+    ],
+    "abstract": "4 databases: Cleveland, Hungary, Switzerland, and the VA Long Beach",
+    "variables": [
+      {
+        "name": "age",
+        "role": "Feature",
+        "type": "Integer",
+        "description": "",
+        "units": "years",
+        "missing_values": "no"
+      },
+      {
+        "name": "sex",
+        "role": "Feature",
+        "type": "Categorical",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "cp",
+        "role": "Feature",
+        "type": "Categorical",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "trestbps",
+        "role": "Feature",
+        "type": "Integer",
+        "description": "resting blood pressure (on admission to the hospital)",
+        "units": "mm Hg",
+        "missing_values": "no"
+      },
+      {
+        "name": "chol",
+        "role": "Feature",
+        "type": "Integer",
+        "description": "serum cholestoral",
+        "units": "mg/dl",
+        "missing_values": "no"
+      },
+      {
+        "name": "fbs",
+        "role": "Feature",
+        "type": "Categorical",
+        "description": "fasting blood sugar > 120 mg/dl",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "restecg",
+        "role": "Feature",
+        "type": "Categorical",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "thalach",
+        "role": "Feature",
+        "type": "Integer",
+        "description": "maximum heart rate achieved",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "exang",
+        "role": "Feature",
+        "type": "Categorical",
+        "description": "exercise induced angina",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "oldpeak",
+        "role": "Feature",
+        "type": "Integer",
+        "description": "ST depression induced by exercise relative to rest",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "slope",
+        "role": "Feature",
+        "type": "Categorical",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "ca",
+        "role": "Feature",
+        "type": "Integer",
+        "description": "number of major vessels (0-3) colored by flourosopy",
+        "units": "",
+        "missing_values": "yes"
+      },
+      {
+        "name": "thal",
+        "role": "Feature",
+        "type": "Categorical",
+        "description": "",
+        "units": "",
+        "missing_values": "yes"
+      },
+      {
+        "name": "num",
+        "role": "Target",
+        "type": "Integer",
+        "description": "diagnosis of heart disease",
+        "units": "",
+        "missing_values": "no"
+      }
+    ]
+  },
+  "breast_cancer": {
+    "uci_id": 17,
+    "name": "Breast Cancer Wisconsin (Diagnostic)",
+    "repository_url": "https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic",
+    "num_instances": 569,
+    "num_features": 30,
+    "feature_columns": [
+      "radius1",
+      "texture1",
+      "perimeter1",
+      "area1",
+      "smoothness1",
+      "compactness1",
+      "concavity1",
+      "concave_points1",
+      "symmetry1",
+      "fractal_dimension1",
+      "radius2",
+      "texture2",
+      "perimeter2",
+      "area2",
+      "smoothness2",
+      "compactness2",
+      "concavity2",
+      "concave_points2",
+      "symmetry2",
+      "fractal_dimension2",
+      "radius3",
+      "texture3",
+      "perimeter3",
+      "area3",
+      "smoothness3",
+      "compactness3",
+      "concavity3",
+      "concave_points3",
+      "symmetry3",
+      "fractal_dimension3"
+    ],
+    "target_columns": [
+      "Diagnosis"
+    ],
+    "abstract": "Diagnostic Wisconsin Breast Cancer Database.",
+    "variables": [
+      {
+        "name": "ID",
+        "role": "ID",
+        "type": "Categorical",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "Diagnosis",
+        "role": "Target",
+        "type": "Categorical",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "radius1",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "texture1",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "perimeter1",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "area1",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "smoothness1",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "compactness1",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "concavity1",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "concave_points1",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "symmetry1",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "fractal_dimension1",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "radius2",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "texture2",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "perimeter2",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "area2",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "smoothness2",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "compactness2",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "concavity2",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "concave_points2",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "symmetry2",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "fractal_dimension2",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "radius3",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "texture3",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "perimeter3",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "area3",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "smoothness3",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "compactness3",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "concavity3",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "concave_points3",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "symmetry3",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      },
+      {
+        "name": "fractal_dimension3",
+        "role": "Feature",
+        "type": "Continuous",
+        "description": "",
+        "units": "",
+        "missing_values": "no"
+      }
+    ]
+  }
+}

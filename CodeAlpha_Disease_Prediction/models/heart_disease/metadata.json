@@ -1,0 +1,1027 @@
+{
+  "disease_key": "heart_disease",
+  "display_name": "Heart Disease (Cleveland)",
+  "uci_id": 45,
+  "uci_name": "Heart Disease",
+  "source_url": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+  "description": "Cleveland Clinic clinical dataset predicting angiographic coronary heart disease from demographics, resting vitals, ECG results, and exercise stress test metrics.",
+  "positive_label_name": "Heart Disease Present",
+  "negative_label_name": "No Heart Disease",
+  "random_state": 42,
+  "split_summary": {
+    "train_rows": 242,
+    "test_rows": 61,
+    "train_positive_rate": 0.4587,
+    "test_positive_rate": 0.459,
+    "feature_columns": [
+      "age",
+      "sex",
+      "cp",
+      "trestbps",
+      "chol",
+      "fbs",
+      "restecg",
+      "thalach",
+      "exang",
+      "oldpeak",
+      "slope",
+      "ca",
+      "thal"
+    ],
+    "transformed_feature_count": 22
+  },
+  "cleaning_summary": {
+    "raw_rows": 303,
+    "clean_rows": 303,
+    "duplicates_removed": 0,
+    "missing_values_by_column": {
+      "ca": 4,
+      "thal": 2
+    },
+    "total_missing_cells": 6,
+    "num_raw_features": 13,
+    "positive_count": 139,
+    "negative_count": 164,
+    "positive_rate": 0.45874587458745875
+  },
+  "feature_schema": [
+    {
+      "name": "age",
+      "kind": "int",
+      "min": 29.0,
+      "max": 77.0,
+      "median": 56.0,
+      "mean": 54.43894389438944,
+      "std": 9.038662442446746
+    },
+    {
+      "name": "sex",
+      "kind": "binary_int",
+      "options": [
+        0,
+        1
+      ],
+      "default": 1
+    },
+    {
+      "name": "cp",
+      "kind": "nominal_int",
+      "options": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "default": 4
+    },
+    {
+      "name": "trestbps",
+      "kind": "int",
+      "min": 94.0,
+      "max": 200.0,
+      "median": 130.0,
+      "mean": 131.68976897689768,
+      "std": 17.59974772958769
+    },
+    {
+      "name": "chol",
+      "kind": "int",
+      "min": 126.0,
+      "max": 564.0,
+      "median": 241.0,
+      "mean": 246.69306930693068,
+      "std": 51.77691754263704
+    },
+    {
+      "name": "fbs",
+      "kind": "binary_int",
+      "options": [
+        0,
+        1
+      ],
+      "default": 0
+    },
+    {
+      "name": "restecg",
+      "kind": "nominal_int",
+      "options": [
+        0,
+        1,
+        2
+      ],
+      "default": 0
+    },
+    {
+      "name": "thalach",
+      "kind": "int",
+      "min": 71.0,
+      "max": 202.0,
+      "median": 153.0,
+      "mean": 149.6072607260726,
+      "std": 22.875003276980376
+    },
+    {
+      "name": "exang",
+      "kind": "binary_int",
+      "options": [
+        0,
+        1
+      ],
+      "default": 0
+    },
+    {
+      "name": "oldpeak",
+      "kind": "float",
+      "min": 0.0,
+      "max": 6.2,
+      "median": 0.8,
+      "mean": 1.0396039603960396,
+      "std": 1.1610750220686348
+    },
+    {
+      "name": "slope",
+      "kind": "nominal_int",
+      "options": [
+        1,
+        2,
+        3
+      ],
+      "default": 1
+    },
+    {
+      "name": "ca",
+      "kind": "int",
+      "min": 0.0,
+      "max": 3.0,
+      "median": 0.0,
+      "mean": 0.6722408026755853,
+      "std": 0.9374383177242163
+    },
+    {
+      "name": "thal",
+      "kind": "nominal_int",
+      "options": [
+        3,
+        6,
+        7
+      ],
+      "default": 3
+    }
+  ],
+  "best_model_key": "support_vector_machine",
+  "best_model_name": "Support Vector Machine",
+  "models": [
+    {
+      "model_key": "logistic_regression",
+      "model_name": "Logistic Regression",
+      "artifact_path": "models/heart_disease/logistic_regression.joblib",
+      "test_metrics": {
+        "accuracy": 0.8689,
+        "precision": 0.8125,
+        "recall": 0.9286,
+        "f1_score": 0.8667,
+        "roc_auc": 0.9578
+      },
+      "cv_metrics": {
+        "accuracy_mean": 0.8388,
+        "accuracy_std": 0.0161,
+        "precision_mean": 0.8769,
+        "recall_mean": 0.7656,
+        "f1_mean": 0.8136,
+        "roc_auc_mean": 0.9069,
+        "roc_auc_std": 0.0177
+      },
+      "confusion_matrix": [
+        [
+          27,
+          6
+        ],
+        [
+          2,
+          26
+        ]
+      ],
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0303,
+          0.0303,
+          0.1818,
+          0.1818,
+          0.303,
+          0.303,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.0357,
+          0.2857,
+          0.2857,
+          0.8929,
+          0.8929,
+          0.9643,
+          0.9643,
+          1.0,
+          1.0
+        ]
+      },
+      "feature_importance": [
+        {
+          "feature": "sex",
+          "importance": 0.13045
+        },
+        {
+          "feature": "ca",
+          "importance": 0.11297
+        },
+        {
+          "feature": "cp_4.0",
+          "importance": 0.09802
+        },
+        {
+          "feature": "thal_7.0",
+          "importance": 0.08237
+        },
+        {
+          "feature": "cp_1.0",
+          "importance": 0.06489
+        },
+        {
+          "feature": "slope_2.0",
+          "importance": 0.06013
+        },
+        {
+          "feature": "thal_3.0",
+          "importance": 0.06003
+        },
+        {
+          "feature": "exang",
+          "importance": 0.05501
+        },
+        {
+          "feature": "cp_3.0",
+          "importance": 0.04887
+        },
+        {
+          "feature": "slope_1.0",
+          "importance": 0.04802
+        },
+        {
+          "feature": "thalach",
+          "importance": 0.03606
+        },
+        {
+          "feature": "trestbps",
+          "importance": 0.03358
+        },
+        {
+          "feature": "restecg_2.0",
+          "importance": 0.02474
+        },
+        {
+          "feature": "thal_6.0",
+          "importance": 0.02301
+        },
+        {
+          "feature": "oldpeak",
+          "importance": 0.02096
+        },
+        {
+          "feature": "fbs",
+          "importance": 0.02038
+        },
+        {
+          "feature": "chol",
+          "importance": 0.01795
+        },
+        {
+          "feature": "restecg_0.0",
+          "importance": 0.01549
+        },
+        {
+          "feature": "cp_2.0",
+          "importance": 0.01507
+        },
+        {
+          "feature": "slope_3.0",
+          "importance": 0.01278
+        },
+        {
+          "feature": "restecg_1.0",
+          "importance": 0.00992
+        },
+        {
+          "feature": "age",
+          "importance": 0.0093
+        }
+      ]
+    },
+    {
+      "model_key": "support_vector_machine",
+      "model_name": "Support Vector Machine",
+      "artifact_path": "models/heart_disease/support_vector_machine.joblib",
+      "test_metrics": {
+        "accuracy": 0.9016,
+        "precision": 0.8667,
+        "recall": 0.9286,
+        "f1_score": 0.8966,
+        "roc_auc": 0.96
+      },
+      "cv_metrics": {
+        "accuracy_mean": 0.8264,
+        "accuracy_std": 0.0315,
+        "precision_mean": 0.8449,
+        "recall_mean": 0.7834,
+        "f1_mean": 0.8065,
+        "roc_auc_mean": 0.886,
+        "roc_auc_std": 0.0176
+      },
+      "confusion_matrix": [
+        [
+          29,
+          4
+        ],
+        [
+          2,
+          26
+        ]
+      ],
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0303,
+          0.0303,
+          0.0909,
+          0.0909,
+          0.2121,
+          0.2121,
+          0.303,
+          0.303,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.0357,
+          0.2857,
+          0.2857,
+          0.8929,
+          0.8929,
+          0.9286,
+          0.9286,
+          0.9643,
+          0.9643,
+          1.0,
+          1.0
+        ]
+      },
+      "feature_importance": []
+    },
+    {
+      "model_key": "random_forest",
+      "model_name": "Random Forest",
+      "artifact_path": "models/heart_disease/random_forest.joblib",
+      "test_metrics": {
+        "accuracy": 0.8689,
+        "precision": 0.8125,
+        "recall": 0.9286,
+        "f1_score": 0.8667,
+        "roc_auc": 0.9529
+      },
+      "cv_metrics": {
+        "accuracy_mean": 0.8139,
+        "accuracy_std": 0.0143,
+        "precision_mean": 0.8264,
+        "recall_mean": 0.7648,
+        "f1_mean": 0.7893,
+        "roc_auc_mean": 0.8926,
+        "roc_auc_std": 0.0289
+      },
+      "confusion_matrix": [
+        [
+          27,
+          6
+        ],
+        [
+          2,
+          26
+        ]
+      ],
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0303,
+          0.0303,
+          0.0303,
+          0.0303,
+          0.0303,
+          0.0303,
+          0.0303,
+          0.0303,
+          0.0606,
+          0.0606,
+          0.0909,
+          0.0909,
+          0.1515,
+          0.1515,
+          0.1818,
+          0.1818,
+          0.2424,
+          0.2424,
+          0.4545,
+          0.5152,
+          0.6667,
+          0.7273,
+          0.8485,
+          0.9091,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.0714,
+          0.1786,
+          0.2143,
+          0.25,
+          0.3214,
+          0.5,
+          0.5714,
+          0.6429,
+          0.7143,
+          0.75,
+          0.75,
+          0.8571,
+          0.8571,
+          0.8929,
+          0.8929,
+          0.9286,
+          0.9286,
+          0.9643,
+          0.9643,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "feature_importance": [
+        {
+          "feature": "ca",
+          "importance": 0.10279
+        },
+        {
+          "feature": "thalach",
+          "importance": 0.09782
+        },
+        {
+          "feature": "thal_3.0",
+          "importance": 0.0878
+        },
+        {
+          "feature": "thal_7.0",
+          "importance": 0.08692
+        },
+        {
+          "feature": "oldpeak",
+          "importance": 0.08578
+        },
+        {
+          "feature": "age",
+          "importance": 0.08176
+        },
+        {
+          "feature": "chol",
+          "importance": 0.07669
+        },
+        {
+          "feature": "cp_4.0",
+          "importance": 0.0753
+        },
+        {
+          "feature": "trestbps",
+          "importance": 0.07318
+        },
+        {
+          "feature": "exang",
+          "importance": 0.04314
+        },
+        {
+          "feature": "sex",
+          "importance": 0.03349
+        },
+        {
+          "feature": "slope_1.0",
+          "importance": 0.03234
+        },
+        {
+          "feature": "slope_2.0",
+          "importance": 0.02405
+        },
+        {
+          "feature": "cp_3.0",
+          "importance": 0.01954
+        },
+        {
+          "feature": "restecg_0.0",
+          "importance": 0.01773
+        },
+        {
+          "feature": "restecg_2.0",
+          "importance": 0.01568
+        },
+        {
+          "feature": "cp_1.0",
+          "importance": 0.01542
+        },
+        {
+          "feature": "fbs",
+          "importance": 0.01181
+        },
+        {
+          "feature": "cp_2.0",
+          "importance": 0.01085
+        },
+        {
+          "feature": "slope_3.0",
+          "importance": 0.00395
+        },
+        {
+          "feature": "thal_6.0",
+          "importance": 0.00378
+        },
+        {
+          "feature": "restecg_1.0",
+          "importance": 0.0002
+        }
+      ]
+    },
+    {
+      "model_key": "xgboost",
+      "model_name": "XGBoost",
+      "artifact_path": "models/heart_disease/xgboost.joblib",
+      "test_metrics": {
+        "accuracy": 0.8852,
+        "precision": 0.8387,
+        "recall": 0.9286,
+        "f1_score": 0.8814,
+        "roc_auc": 0.9481
+      },
+      "cv_metrics": {
+        "accuracy_mean": 0.8016,
+        "accuracy_std": 0.0169,
+        "precision_mean": 0.7932,
+        "recall_mean": 0.7743,
+        "f1_mean": 0.7806,
+        "roc_auc_mean": 0.8679,
+        "roc_auc_std": 0.0281
+      },
+      "confusion_matrix": [
+        [
+          28,
+          5
+        ],
+        [
+          2,
+          26
+        ]
+      ],
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0303,
+          0.0303,
+          0.0606,
+          0.0606,
+          0.0909,
+          0.0909,
+          0.2121,
+          0.2121,
+          0.3939,
+          0.3939,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.0357,
+          0.3571,
+          0.3571,
+          0.6429,
+          0.6429,
+          0.7857,
+          0.7857,
+          0.9286,
+          0.9286,
+          0.9643,
+          0.9643,
+          1.0,
+          1.0
+        ]
+      },
+      "feature_importance": [
+        {
+          "feature": "thal_3.0",
+          "importance": 0.302
+        },
+        {
+          "feature": "cp_4.0",
+          "importance": 0.10901
+        },
+        {
+          "feature": "thal_7.0",
+          "importance": 0.07777
+        },
+        {
+          "feature": "ca",
+          "importance": 0.06683
+        },
+        {
+          "feature": "cp_1.0",
+          "importance": 0.0517
+        },
+        {
+          "feature": "slope_2.0",
+          "importance": 0.04822
+        },
+        {
+          "feature": "sex",
+          "importance": 0.03811
+        },
+        {
+          "feature": "cp_3.0",
+          "importance": 0.0377
+        },
+        {
+          "feature": "exang",
+          "importance": 0.03419
+        },
+        {
+          "feature": "slope_1.0",
+          "importance": 0.03156
+        },
+        {
+          "feature": "oldpeak",
+          "importance": 0.03012
+        },
+        {
+          "feature": "age",
+          "importance": 0.02735
+        },
+        {
+          "feature": "thalach",
+          "importance": 0.02308
+        },
+        {
+          "feature": "restecg_0.0",
+          "importance": 0.02292
+        },
+        {
+          "feature": "chol",
+          "importance": 0.02284
+        },
+        {
+          "feature": "trestbps",
+          "importance": 0.02089
+        },
+        {
+          "feature": "cp_2.0",
+          "importance": 0.01747
+        },
+        {
+          "feature": "restecg_2.0",
+          "importance": 0.0173
+        },
+        {
+          "feature": "fbs",
+          "importance": 0.01551
+        },
+        {
+          "feature": "thal_6.0",
+          "importance": 0.00546
+        },
+        {
+          "feature": "restecg_1.0",
+          "importance": 0.0
+        },
+        {
+          "feature": "slope_3.0",
+          "importance": 0.0
+        }
+      ]
+    }
+  ],
+  "eda": {
+    "disease_key": "heart_disease",
+    "target_distribution_plot": "notebooks/eda_plots/heart_disease/target_distribution.png",
+    "correlation_heatmap_plot": "notebooks/eda_plots/heart_disease/correlation_heatmap.png",
+    "feature_distributions_plot": "notebooks/eda_plots/heart_disease/feature_distributions.png",
+    "feature_importance_plot": "notebooks/eda_plots/heart_disease/feature_importance.png",
+    "mutual_information": [
+      {
+        "feature": "thal",
+        "score": 0.18346
+      },
+      {
+        "feature": "ca",
+        "score": 0.15046
+      },
+      {
+        "feature": "cp",
+        "score": 0.13378
+      },
+      {
+        "feature": "slope",
+        "score": 0.1035
+      },
+      {
+        "feature": "thalach",
+        "score": 0.09074
+      },
+      {
+        "feature": "oldpeak",
+        "score": 0.079
+      },
+      {
+        "feature": "exang",
+        "score": 0.06602
+      },
+      {
+        "feature": "chol",
+        "score": 0.06549
+      },
+      {
+        "feature": "sex",
+        "score": 0.02363
+      },
+      {
+        "feature": "fbs",
+        "score": 0.02012
+      },
+      {
+        "feature": "restecg",
+        "score": 0.00519
+      },
+      {
+        "feature": "trestbps",
+        "score": 0.0
+      },
+      {
+        "feature": "age",
+        "score": 0.0
+      }
+    ],
+    "correlation_matrix": {
+      "columns": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal",
+        "target"
+      ],
+      "values": [
+        [
+          1.0,
+          -0.098,
+          0.104,
+          0.285,
+          0.209,
+          0.119,
+          0.149,
+          -0.394,
+          0.092,
+          0.204,
+          0.162,
+          0.365,
+          0.128,
+          0.223
+        ],
+        [
+          -0.098,
+          1.0,
+          0.01,
+          -0.064,
+          -0.2,
+          0.048,
+          0.022,
+          -0.049,
+          0.146,
+          0.102,
+          0.038,
+          0.086,
+          0.381,
+          0.277
+        ],
+        [
+          0.104,
+          0.01,
+          1.0,
+          -0.036,
+          0.072,
+          -0.04,
+          0.068,
+          -0.334,
+          0.384,
+          0.202,
+          0.152,
+          0.233,
+          0.262,
+          0.414
+        ],
+        [
+          0.285,
+          -0.064,
+          -0.036,
+          1.0,
+          0.13,
+          0.175,
+          0.147,
+          -0.045,
+          0.065,
+          0.189,
+          0.117,
+          0.098,
+          0.134,
+          0.151
+        ],
+        [
+          0.209,
+          -0.2,
+          0.072,
+          0.13,
+          1.0,
+          0.01,
+          0.171,
+          -0.003,
+          0.061,
+          0.047,
+          -0.004,
+          0.124,
+          0.018,
+          0.085
+        ],
+        [
+          0.119,
+          0.048,
+          -0.04,
+          0.175,
+          0.01,
+          1.0,
+          0.07,
+          -0.008,
+          0.026,
+          0.006,
+          0.06,
+          0.141,
+          0.065,
+          0.025
+        ],
+        [
+          0.149,
+          0.022,
+          0.068,
+          0.147,
+          0.171,
+          0.07,
+          1.0,
+          -0.083,
+          0.085,
+          0.114,
+          0.134,
+          0.132,
+          0.024,
+          0.169
+        ],
+        [
+          -0.394,
+          -0.049,
+          -0.334,
+          -0.045,
+          -0.003,
+          -0.008,
+          -0.083,
+          1.0,
+          -0.378,
+          -0.343,
+          -0.386,
+          -0.266,
+          -0.274,
+          -0.417
+        ],
+        [
+          0.092,
+          0.146,
+          0.384,
+          0.065,
+          0.061,
+          0.026,
+          0.085,
+          -0.378,
+          1.0,
+          0.288,
+          0.258,
+          0.146,
+          0.325,
+          0.432
+        ],
+        [
+          0.204,
+          0.102,
+          0.202,
+          0.189,
+          0.047,
+          0.006,
+          0.114,
+          -0.343,
+          0.288,
+          1.0,
+          0.578,
+          0.301,
+          0.342,
+          0.425
+        ],
+        [
+          0.162,
+          0.038,
+          0.152,
+          0.117,
+          -0.004,
+          0.06,
+          0.134,
+          -0.386,
+          0.258,
+          0.578,
+          1.0,
+          0.111,
+          0.287,
+          0.339
+        ],
+        [
+          0.365,
+          0.086,
+          0.233,
+          0.098,
+          0.124,
+          0.141,
+          0.132,
+          -0.266,
+          0.146,
+          0.301,
+          0.111,
+          1.0,
+          0.255,
+          0.46
+        ],
+        [
+          0.128,
+          0.381,
+          0.262,
+          0.134,
+          0.018,
+          0.065,
+          0.024,
+          -0.274,
+          0.325,
+          0.342,
+          0.287,
+          0.255,
+          1.0,
+          0.522
+        ],
+        [
+          0.223,
+          0.277,
+          0.414,
+          0.151,
+          0.085,
+          0.025,
+          0.169,
+          -0.417,
+          0.432,
+          0.425,
+          0.339,
+          0.46,
+          0.522,
+          1.0
+        ]
+      ]
+    }
+  }
+}
